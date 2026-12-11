@@ -48,6 +48,7 @@ NORMAL_MODEL(HOOKE_HYSTERESIS,hooke/hysteresis,2)
 #define NORMAL_MODEL_HOOKE_HYSTERESIS_H_
 #include "contact_models.h"
 #include "normal_model_base.h"
+#include "normal_model_hooke.h" // base class NormalModel<HOOKE>; do not rely on the include order in style_normal_model.h
 #include <cmath>
 #include "atom.h"
 #include "force.h"
